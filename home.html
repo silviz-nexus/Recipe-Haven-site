@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <title>Recipe Haven - Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <h1 class="nav-logo">Recipe Haven</h1>
+      <ul class="nav-menu">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="index.html">Recipes</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="search-container">
+    <input type="text" id="search-bar" placeholder="Search recipes...">
+  </div>
+
+  <main class="home-container">
+    <header class="hero">
+      <h1>Welcome to Recipe Haven</h1>
+      <p>Discover delicious recipes for every occasion</p>
+    </header>
+
+    <section class="recipes-grid" id="recipes-list">
+      <div class="recipe-card" data-category="breakfast">
+        <img src="./assets/images/image-omelette.jpeg" alt="Omelette">
+        <h3>Simple Omelette</h3>
+        <p>Easy and quick dish, perfect for any meal.</p>
+        <a href="index.html">View Recipe</a>
+      </div>
+      <div class="recipe-card" data-category="main">
+        <img src="./assets/images/pasta.jpg" alt="Pasta">
+        <h3>Classic Pasta</h3>
+        <p>A hearty Italian favorite.</p>
+        <a href="pasta.html">View Recipe</a>
+      </div>
+      <div class="recipe-card" data-category="salad">
+        <img src="./assets/images/salad.jpg" alt="Salad">
+        <h3>Fresh Salad</h3>
+        <p>Light and refreshing.</p>
+        <a href="salad.html">View Recipe</a>
+      </div>
+      <div class="recipe-card" data-category="main">
+        <img src="./assets/images/burger.jpg" alt="Burger">
+        <h3>Juicy Burger</h3>
+        <p>Grill to perfection.</p>
+        <a href="burger.html">View Recipe</a>
+      </div>
+      <div class="recipe-card" data-category="soup">
+        <img src="./assets/images/soup.jpg" alt="Soup">
+        <h3>Comforting Soup</h3>
+        <p>Warm and soothing.</p>
+        <a href="soup.html">View Recipe</a>
+      </div>
+      <div class="recipe-card" data-category="dessert">
+        <img src="./assets/images/desert.jpg" alt="Dessert">
+        <h3>Sweet Dessert</h3>
+        <p>Indulge in sweetness.</p>
+        <a href="dessert.html">View Recipe</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2023 Recipe Haven. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
